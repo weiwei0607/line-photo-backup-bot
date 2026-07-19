@@ -16,5 +16,7 @@ services:
         sync: false
       - key: GOOGLE_SHEET_ID
         sync: false
+      - key: GEMINI_API_KEY
+        sync: false
       - key: PHOTO_BACKUP_ENABLED
         value: "true"

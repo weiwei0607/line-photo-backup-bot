@@ -8,7 +8,7 @@ import base64
 import requests
 
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-_DEFAULT_MODEL = "gemini-1.5-flash"
+_DEFAULT_MODEL = "gemini-2.5-flash"
 
 
 def download_audio(message_id: str, channel_token: str) -> tuple[bytes, str] | tuple[None, None]:
